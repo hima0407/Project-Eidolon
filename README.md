@@ -4,6 +4,8 @@
 
 ![Eidolon v1, generated from the design closure](results/16_geometry/render_hero.png)
 
+**[▶ Spin the aircraft in 3D](https://hima0407.github.io/Project-Eidolon/viewer/)**: the interactive viewer, generated from the same design model.
+
 Eidolon is a first-semester conceptual design of a 750 kg, two-seat, single-engine trainer. It sits in the same class as India's CSIR-NAL **Hansa-NG**. Every number in this repository comes out of one Python pipeline: airfoils, wing, structure and mass, drag, propeller, engine choice, tail, CG, performance, loads, landing gear and the 3-D model. Every chosen value is the result of a study you can re-run with one command.
 
 > **Status:** preliminary design (conceptual phase). Results are outputs of calibrated engineering models, not flight-test or wind-tunnel data. [Methods & validation](docs/METHODS_AND_VALIDATION.md) lists what each model can and cannot claim.
